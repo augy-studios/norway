@@ -14,6 +14,7 @@ required identifying header, or just protecting a rate limit).
 ## Repo layout
 
 - [`main-site/`](main-site/): the actual site (everything Vercel deploys).
+- [`docs/`](docs/): [how the liquid glass works](docs/liquid-glass-spec.md).
 - [`LICENSE`](LICENSE): MIT.
 - [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md): Contributor Covenant.
 

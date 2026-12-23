@@ -1,12 +1,13 @@
 // Bump CACHE on every deploy that changes anything this worker serves. The
 // browser compares this file byte for byte, so a version left alone means no
 // new worker is ever installed and nobody is ever prompted to reload.
-const CACHE = "norway-v20";
+const CACHE = "norway-v21";
 const API_CACHE = "norway-api-v15";
 
 const ASSETS = [
   "/",
   "/index.html",
+  "/assets/css/liquid-glass.css",
   "/assets/css/theme.css",
   "/assets/css/home.css",
   "/assets/js/icons.js",
@@ -14,6 +15,8 @@ const ASSETS = [
   "/assets/js/theme.js",
   "/assets/js/update.js",
   "/assets/js/home.js",
+  "/assets/js/glass.js",
+  "/assets/js/glass-page.js",
   "/stats",
   "/stats/",
   "/stats/index.html",

@@ -30,14 +30,24 @@ headers tuned to how often that dataset actually changes.
 - **Theme**: 7 solid, static accent colours, picked via the palette button
   next to the theme switcher. Persisted in `localStorage` and applied through
   a `data-theme` attribute before first paint.
-- **Look**: glassmorphism, translucent blurred panels over a flat,
-  theme-coloured background.
+- **Look**: plain cards over a flat, theme-coloured background, with glass for
+  what floats over the page.
 - **Font**: Jua, everywhere, loaded with `font-display: swap`.
 - **Icons**: inline SVG throughout, kept in a shared set in
   `assets/js/icons.js`.
 - Shared styles and scripts live in `assets/css/theme.css` and
   `assets/js/theme.js` (the theme picker modal) plus `assets/js/icons.js`;
   each page adds its own small CSS/JS file alongside its `index.html`.
+
+## Liquid glass
+
+The dialogs and the chart tooltips are liquid glass, to
+`docs/liquid-glass-spec.md` at the repo root: they bend the page behind them in
+Chromium, and are frosted with lit edges elsewhere. Cards and search boxes are
+content, so they stay plain. `assets/js/glass-page.js` and
+`assets/css/liquid-glass.css` are copied from the spec unchanged;
+`assets/js/glass.js` says what is glass here. Graphics Low in the theme window
+brings back the plain frosted glass.
 
 ## Offline support
 
