@@ -44,7 +44,7 @@ headers tuned to how often that dataset actually changes.
 The dialogs and the chart tooltips are liquid glass, to
 `docs/liquid-glass-spec.md` at the repo root: they bend the page behind them in
 Chromium, and are frosted with lit edges elsewhere. Cards and search boxes are
-content, so they stay plain. `assets/js/glass-page.js` and
+content, so they stay plain. `assets/js/glass-page.js`, `assets/js/glass-blobs.js` and
 `assets/css/liquid-glass.css` are copied from the spec unchanged;
 `assets/js/glass.js` says what is glass here. Graphics Low in the theme window
 brings back the plain frosted glass.
